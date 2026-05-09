@@ -1,0 +1,1 @@
+This page is the modified laravel blade template using the fictional example of Dev sapce
